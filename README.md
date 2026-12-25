@@ -21,6 +21,11 @@ Based in Hanoi, working at [Bliksund](https://bliksund.com), which makes softwar
 | [**FamilyRoots**](https://github.com/namphuongtran/familyroots) | Digital gia phả for Vietnamese family clans, on web and mobile | In development |
 | [**llm-serving-stack**](https://github.com/namphuongtran/llm-serving-stack) | LLM inference on Kubernetes with identity, token quota and autoscaling | Runs on a local cluster |
 
+Also on GitHub:
+
+- [**fastmicro**](https://github.com/namphuongtran/fastmicro): microservices in Python and FastAPI, with identity, audit, notification and gateway services
+- [**pulumi-cloud-native-enterprise-platform**](https://github.com/namphuongtran/pulumi-cloud-native-enterprise-platform): a multi-tenant Azure landing zone in Pulumi and TypeScript
+
 ## Writing
 
 - [The Agent Harness](https://namphuongtran.github.io/ai-vault/building/agent-harness/)
