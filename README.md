@@ -2,7 +2,7 @@
 
 I design systems that have to stay up, and platforms where AI agents do real engineering work while people stay in control.
 
-Based in Hanoi, working at [Bliksund](https://bliksund.com), which makes software for emergency services.
+Based in Hanoi, working at Bliksund.
 
 ## What I work on
 
