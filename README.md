@@ -2,8 +2,6 @@
 
 I design systems that have to stay up, and platforms where AI agents do real engineering work while people stay in control.
 
-Based in Hanoi, working at Bliksund.
-
 ## What I work on
 
 - **Mission-critical architecture**: high availability, resilience and low downtime for systems that emergency services depend on
